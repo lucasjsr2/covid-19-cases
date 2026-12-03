@@ -4,7 +4,8 @@ A mobile-first dashboard built with Ionic + React that shows real-time COVID-19 
 
 ## Stack
 
-- [React 18](https://reactjs.org) + [TypeScript 4](https://www.typescriptlang.org/)
+- [Bun](https://bun.sh) — package manager and test runner
+- [React 18](https://reactjs.org) + [TypeScript 5](https://www.typescriptlang.org/)
 - [Ionic 8](https://ionicframework.com/) — mobile UI framework
 - [Capacitor 7](https://capacitorjs.com/) — Android/iOS packaging
 - [React Router 6](https://reactrouter.com/) — routing
@@ -14,8 +15,8 @@ A mobile-first dashboard built with Ionic + React that shows real-time COVID-19 
 ## Getting started
 
 ```bash
-pnpm install
-pnpm start
+bun install
+bun start
 ```
 
 ## Architecture
@@ -34,11 +35,11 @@ App → Routes (CovidProvider wraps everything)
 
 | Command | Description |
 |---|---|
-| `pnpm start` | Start dev server |
-| `pnpm build` | Production build |
-| `pnpm android:init` | Generate the `android/` platform folder (run once) |
-| `pnpm android:sync` | Rebuild web and sync to Android |
-| `pnpm android:open` | Open project in Android Studio |
+| `bun start` | Start dev server |
+| `bun run build` | Production build |
+| `bun run android:init` | Generate the `android/` platform folder (run once) |
+| `bun run android:sync` | Rebuild web and sync to Android |
+| `bun run android:open` | Open project in Android Studio |
 
 ## License
 

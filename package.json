@@ -2,6 +2,20 @@
   "name": "covid-19-cases",
   "version": "1.0.0",
   "private": true,
+  "description": "COVID-19 Brazil statistics tracker by state",
+  "packageManager": "bun@1.4.4",
+  "engines": {
+    "node": ">=22",
+    "bun": ">=1.4"
+  },
+  "scripts": {
+    "start": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview",
+    "android:init": "cap add android",
+    "android:sync": "bun run build && cap sync",
+    "android:open": "cap open android"
+  },
   "dependencies": {
     "@capacitor/android": "^7.0.0",
     "@capacitor/core": "^7.0.0",
@@ -29,13 +43,8 @@
     "typescript": "^5.5.4",
     "vite": "^8.0.0"
   },
-  "scripts": {
-    "start": "vite",
-    "build": "tsc && vite build",
-    "preview": "vite preview",
-    "android:init": "cap add android",
-    "android:sync": "pnpm build && cap sync",
-    "android:open": "cap open android"
+  "overrides": {
+    "tar": "^8.0.0"
   },
   "browserslist": {
     "production": [
@@ -48,6 +57,5 @@
       "last 1 firefox version",
       "last 1 safari version"
     ]
-  },
-  "description": "COVID-19 Brazil statistics tracker by state"
+  }
 }
